@@ -73,7 +73,7 @@ jobs:
         continue-on-error: true
         env:
           SKY130PR: ${{ github.workspace }}/skywater-pdk-libs-sky130_fd_pr
-          SIMTIMEOUT: "2400"
+          SIMTIMEOUT: "3600"
           NO_RETRY: "1"
           OMP_NUM_THREADS: "1"
           OTA_WP: "80"
@@ -96,9 +96,9 @@ jobs:
           for S in "dtdiv=120" "dtdiv=175" "dtdiv=225" "dtdiv=275" "dtdiv=450" "dtdiv=700" "dtdiv=1200" "method=1 dtdiv=300" "method=1 reltol=2e-4 dtdiv=400" "reltol=5e-4 itl4=100 gmin=1e-11 dtdiv=250"; do
             echo "== attempt: $S"
             python3 sim/run_dsm2_fd_vn.py ${{ matrix.pt.c }} 8192 7 $J osr=256 temp=${{ matrix.pt.t }} vdd=${{ matrix.pt.v }} cvcm=10e-12 real_latch=1 tg_scale=16 vref=0.3 vin_amp=0.15 nfac=2 sref=100e-6 cmfb_w=${{ inputs.cmfb_w }} cm_rs=${{ inputs.cm_rs }} $XARGS $S || true
-            if done_ok; then echo "${{ matrix.pt.n }}: completed with extra setting: $S" | tee -a out/retry_log.txt; exit 0; fi
+            if done_ok; then echo "${{ matrix.pt.n }}: completed with extra setting: $S" | tee -a out/retry_${{ matrix.pt.n }}.txt; exit 0; fi
           done
-          echo "${{ matrix.pt.n }}: ABORTED after all extra settings" | tee -a out/retry_log.txt
+          echo "${{ matrix.pt.n }}: ABORTED after all extra settings" | tee -a out/retry_${{ matrix.pt.n }}.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: "v18m-${{ matrix.pt.n }}", path: out/}
@@ -117,7 +117,7 @@ jobs:
       - run: |
           ls raw | wc -l
           echo '### Rerun log (solver settings used after an aborted first pass)' | tee summary.md >> "$GITHUB_STEP_SUMMARY"
-          cat raw/retry_log.txt 2>/dev/null | tee -a summary.md >> "$GITHUB_STEP_SUMMARY" || echo 'no reruns needed' | tee -a summary.md >> "$GITHUB_STEP_SUMMARY"
+          if ls raw/retry_*.txt >/dev/null 2>&1; then cat raw/retry_*.txt | tee -a summary.md >> "$GITHUB_STEP_SUMMARY"; else echo 'no reruns needed' | tee -a summary.md >> "$GITHUB_STEP_SUMMARY"; fi
           python3 sim/hd2tab.py raw | tee -a summary.md >> "$GITHUB_STEP_SUMMARY"
           python3 sim/cic3_eval.py "raw/*_bits.npy" | tee -a summary.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
