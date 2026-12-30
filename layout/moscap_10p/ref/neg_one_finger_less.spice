@@ -1,0 +1,4 @@
+* vcm MOS capacitor: nfet_01v8 W=20 L=2.0, 41 fingers, gate vcm, S/D/B gnd
+.subckt moscap_10p vcm gnd
+XM0 gnd vcm gnd gnd sky130_fd_pr__nfet_01v8 w=20 l=2.0 m=40
+.ends

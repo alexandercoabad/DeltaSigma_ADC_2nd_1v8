@@ -1,0 +1,15 @@
+* NGSPICE file created from res_sense_1M.ext - technology: sky130A
+
+.subckt res_sense_1M
+X0 a_4316_6201# a_4476_2315# VSUBS sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+X1 a_4316_6201# a_4156_2315# VSUBS sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+X2 b a_5436_2315# VSUBS sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+X3 a_5276_6201# a_5436_2315# VSUBS sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+X4 a a_4156_2315# VSUBS sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+X5 a_4956_6201# a_4796_2315# VSUBS sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+X6 a_5276_6201# a_5116_2315# VSUBS sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+X7 a_4956_6201# a_5116_2315# VSUBS sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+X8 a_4636_6201# a_4796_2315# VSUBS sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+X9 a_4636_6201# a_4476_2315# VSUBS sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+.ends
+

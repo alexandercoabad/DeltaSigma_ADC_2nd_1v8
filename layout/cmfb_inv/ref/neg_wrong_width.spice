@@ -1,0 +1,7 @@
+* CMFB inverter of the differential loop (cmfb_w = 20 um): core WN = WP = 20 um at L 1.0, header 15 um, footer 5 um at L 0.5 (01v8 devices) = the OTA scaled by 0.25; also the vcm replica when g and out are joined
+.subckt cmfb_inv vdda gnd g out en enb
+XMhp vcp enb vdda vdda sky130_fd_pr__pfet_01v8 w=15 l=0.5
+XMp  out g   vcp  vcp  sky130_fd_pr__pfet_01v8 w=20 l=1.0
+XMn  out g   vcn  gnd  sky130_fd_pr__nfet_01v8 w=16 l=1.0
+XMhn vcn en  gnd  gnd  sky130_fd_pr__nfet_01v8 w=5 l=0.5
+.ends

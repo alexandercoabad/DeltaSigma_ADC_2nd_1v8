@@ -1,0 +1,30 @@
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_JYZ97G in circuit cmfb_inv (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_B9S8LH in circuit cmfb_inv (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_YCASZF in circuit cmfb_inv (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_4VD2HS in circuit cmfb_inv (0)(1 instance)
+Class cmfb_inv:  Merged 9 devices.
+
+Subcircuit summary:
+Circuit 1: cmfb_inv                        |Circuit 2: cmfb_inv                        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+sky130_fd_pr__pfet_01v8 (2)                |sky130_fd_pr__pfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cmfb_inv                        |Circuit 2: cmfb_inv                        
+-------------------------------------------|-------------------------------------------
+enb                                        |enb                                        
+en                                         |en                                         
+vdda                                       |vdda                                       
+out                                        |out                                        
+g                                          |g                                          
+gnd                                        |gnd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cmfb_inv and cmfb_inv are equivalent.
+Circuits match uniquely.

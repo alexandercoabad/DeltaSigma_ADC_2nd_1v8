@@ -1,0 +1,28 @@
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_8TR2B6 in circuit moscap_10p (0)(1 instance)
+Class moscap_10p:  Merged 40 devices.
+
+Subcircuit summary:
+Circuit 1: moscap_10p                      |Circuit 2: moscap_10p                      
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (1)                |sky130_fd_pr__nfet_01v8 (1)                
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+sky130_fd_pr__nfet_01v8_8TR2B6mn/sky130_fd_pr__nfet_01v80 vs. sky130_fd_pr__nfet_01v8M0:
+ w circuit1: 820   circuit2: 800   (delta=2.47%, cutoff=1%)
+
+Subcircuit pins:
+Circuit 1: moscap_10p                      |Circuit 2: moscap_10p                      
+-------------------------------------------|-------------------------------------------
+vcm                                        |vcm                                        
+gnd                                        |gnd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes moscap_10p and moscap_10p are equivalent.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: moscap_10p

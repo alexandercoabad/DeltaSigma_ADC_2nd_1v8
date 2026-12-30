@@ -1,0 +1,34 @@
+* NGSPICE file created from cmfb_inv.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_JYZ97G B D0 G S1 D2 S3 a_487_n500#
+X0 a_487_n500# G S3 B sky130_fd_pr__nfet_01v8 ad=1.45 pd=10.58 as=0.725 ps=5.29 w=5 l=1
+X1 D2 G S1 B sky130_fd_pr__nfet_01v8 ad=0.725 pd=5.29 as=0.725 ps=5.29 w=5 l=1
+X2 S3 G D2 B sky130_fd_pr__nfet_01v8 ad=0.725 pd=5.29 as=0.725 ps=5.29 w=5 l=1
+X3 S1 G D0 B sky130_fd_pr__nfet_01v8 ad=0.725 pd=5.29 as=1.45 ps=10.58 w=5 l=1
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_B9S8LH B D0 G S1 D2 S3 a_487_n500#
+X0 D2 G S1 B sky130_fd_pr__pfet_01v8 ad=0.725 pd=5.29 as=0.725 ps=5.29 w=5 l=1
+X1 S3 G D2 B sky130_fd_pr__pfet_01v8 ad=0.725 pd=5.29 as=0.725 ps=5.29 w=5 l=1
+X2 S1 G D0 B sky130_fd_pr__pfet_01v8 ad=0.725 pd=5.29 as=1.45 ps=10.58 w=5 l=1
+X3 a_487_n500# G S3 B sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.58 as=0.725 ps=5.29 w=5 l=1
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_YCASZF B D0 G S1 a_129_n250#
+X0 a_129_n250# G S1 B sky130_fd_pr__nfet_01v8 ad=0.725 pd=5.58 as=0.3625 ps=2.79 w=2.5 l=0.5
+X1 S1 G D0 B sky130_fd_pr__nfet_01v8 ad=0.3625 pd=2.79 as=0.725 ps=5.58 w=2.5 l=0.5
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_4VD2HS B D0 G S1 D2 S2
+X0 S1 G D0 B sky130_fd_pr__pfet_01v8 ad=0.725 pd=5.29 as=1.45 ps=10.58 w=5 l=0.5
+X1 S2 G D2 B sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.58 as=0.725 ps=5.29 w=5 l=0.5
+X2 D2 G S1 B sky130_fd_pr__pfet_01v8 ad=0.725 pd=5.29 as=0.725 ps=5.29 w=5 l=0.5
+.ends
+
+.subckt cmfb_inv g en enb vdda gnd out
+Xmn gnd out g mn/S3 out mn/S3 out sky130_fd_pr__nfet_01v8_JYZ97G
+Xmp mp/B out g mp/B out mp/B out sky130_fd_pr__pfet_01v8_B9S8LH
+Xhn gnd mn/S3 en gnd mn/S3 sky130_fd_pr__nfet_01v8_YCASZF
+Xhp vdda mp/B enb vdda mp/B vdda sky130_fd_pr__pfet_01v8_4VD2HS
+.ends
+
