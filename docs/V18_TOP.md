@@ -28,3 +28,6 @@ ASSUMPTION A: CMFB halves xcf1..4 = integrator 1 p, 1 n, 2 p, 2 n.
 - Power: wires are routed as thin nets to the stripes, no straps (IR drop, electromigration unchecked).
 - The resistor cell res_sense_1M has had extraction topology checked but no Netgen LVS yet.
 - Phase wires from the macro (p1, p2: about 360 um half-perimeter) drive 8 to 10 switch gates each; clock skew and macro drive strength unchecked.
+
+## Verilog files
+`src/project.v` stays the decimator RTL (module `tt_um_cic3_decimator`), which the cocotb test in `test/` needs. The tile port stub is `src/tile_stub.v`; `info.yaml` (`source_files`) and `gds.yaml` (`verilog_path`) point to it.
