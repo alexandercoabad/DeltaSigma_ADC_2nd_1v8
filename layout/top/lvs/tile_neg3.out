@@ -1,0 +1,55 @@
+
+Cell tile_flat disconnected node: clk
+Cell tile_flat disconnected node: ena
+Cell tile_flat disconnected node: rst_n
+Cell tile_flat disconnected node: ui_in[1]
+Cell tile_flat disconnected node: uo_out[0]
+Cell tile_flat disconnected node: uo_out[1]
+
+Cell tile disconnected node: clk
+Cell tile disconnected node: ena
+Cell tile disconnected node: rst_n
+Cell tile disconnected node: ui_in[1]
+Cell tile disconnected node: uo_out[0]
+Cell tile disconnected node: uo_out[1]
+Class tile_flat:  Merged 411 devices.
+Class tile:  Merged 70 devices.
+
+Cell tile_flat disconnected node: clk
+Cell tile_flat disconnected node: ena
+Cell tile_flat disconnected node: rst_n
+Cell tile_flat disconnected node: ui_in[1]
+Cell tile_flat disconnected node: uo_out[0]
+Cell tile_flat disconnected node: uo_out[1]
+
+Cell tile disconnected node: clk
+Cell tile disconnected node: ena
+Cell tile disconnected node: rst_n
+Cell tile disconnected node: ui_in[1]
+Cell tile disconnected node: uo_out[0]
+Cell tile disconnected node: uo_out[1]
+
+Subcircuit summary:
+Circuit 1: tile_flat                       |Circuit 2: tile                            
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (50)               |sky130_fd_pr__pfet_01v8 (50)               
+sky130_fd_pr__nfet_01v8 (50)               |sky130_fd_pr__nfet_01v8 (50)               
+sky130_fd_pr__cap_mim_m3_1 (8)             |sky130_fd_pr__cap_mim_m3_1 (8)             
+sky130_fd_pr__res_xhigh_po_0p35 (4)        |sky130_fd_pr__res_xhigh_po_0p35 (4)        
+Number of devices: 112                     |Number of devices: 112                     
+Number of nets: 63                         |Number of nets: 63                         
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: tile_flat                       |Circuit 2: tile                            
+
+---------------------------------------------------------------------------------------
+Net: uio_out[5]                            |Net: uio_out[4]                            
+  sky130_fd_pr__pfet_01v8/2 = 4            |  sky130_fd_pr__pfet_01v8/2 = 1            
+                                           |  sky130_fd_pr__nfet_01v8/2 = 3            
+                                           |                                           
+Net: uio_out[4]                            |Net: uio_out[5]                            
+  sky130_fd_pr__nfet_01v8/2 = 4            |  sky130_fd_pr__nfet_01v8/2 = 1            
+                                           |  sky130_fd_pr__pfet_01v8/2 = 3            
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Netlists do not match.

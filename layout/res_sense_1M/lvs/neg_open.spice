@@ -1,0 +1,12 @@
+.subckt res_sense_1M a b
+XR0 a n1 gnd sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+XR1 n1 n2 gnd sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+XR2 n2 n3 gnd sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+XR3 n3 n4 gnd sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+XR4 n4 n9 gnd sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+XR5 n5 n6 gnd sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+XR6 n6 n7 gnd sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+XR7 n7 n8 gnd sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+XR8 n8 n9 gnd sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+XR9 n9 b gnd sky130_fd_pr__res_xhigh_po_0p35 l=17.43
+.ends

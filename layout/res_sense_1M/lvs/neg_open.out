@@ -1,0 +1,57 @@
+
+Subcircuit summary:
+Circuit 1: res_sense_1M                    |Circuit 2: res_sense_1M                    
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__res_xhigh_po_0p35 (1)        |sky130_fd_pr__res_xhigh_po_0p35 (3) **Mism 
+Number of devices: 1 **Mismatch**          |Number of devices: 3 **Mismatch**          
+Number of nets: 3 **Mismatch**             |Number of nets: 5 **Mismatch**             
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: res_sense_1M                    |Circuit 2: res_sense_1M                    
+
+---------------------------------------------------------------------------------------
+(no matching net)                          |Net: n9                                    
+                                           |  sky130_fd_pr__res_xhigh_po_0p35/(1|2) =  
+                                           |                                           
+(no matching net)                          |Net: gnd                                   
+                                           |  sky130_fd_pr__res_xhigh_po_0p35/3 = 3    
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: VSUBS                                 |Net: b                                     
+  sky130_fd_pr__res_xhigh_po_0p35/3 = 1    |  sky130_fd_pr__res_xhigh_po_0p35/(1|2) =  
+                                           |                                           
+(no matching net)                          |Net: n5                                    
+                                           |  sky130_fd_pr__res_xhigh_po_0p35/(1|2) =  
+                                           |                                           
+(no matching net)                          |Net: a                                     
+                                           |  sky130_fd_pr__res_xhigh_po_0p35/(1|2) =  
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: b                                     |(no matching net)                          
+  sky130_fd_pr__res_xhigh_po_0p35/(1|2) =  |                                           
+                                           |                                           
+Net: a                                     |(no matching net)                          
+  sky130_fd_pr__res_xhigh_po_0p35/(1|2) =  |                                           
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: res_sense_1M                    |Circuit 2: res_sense_1M                    
+
+---------------------------------------------------------------------------------------
+Instance: sky130_fd_pr__res_xhigh_po_0p352 |Instance: sky130_fd_pr__res_xhigh_po_0p35R 
+  (1,2) = (1,1)                            |  (1,2) = (3,1)                            
+  3 = 1                                    |  3 = 3                                    
+                                           |                                           
+(no matching instance)                     |Instance: sky130_fd_pr__res_xhigh_po_0p35R 
+                                           |  (1,2) = (3,1)                            
+                                           |  3 = 3                                    
+                                           |                                           
+                                           |                                           
+(no matching instance)                     |Instance: sky130_fd_pr__res_xhigh_po_0p35R 
+                                           |  (1,2) = (3,1)                            
+                                           |  3 = 3                                    
+                                           |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Netlists do not match.
